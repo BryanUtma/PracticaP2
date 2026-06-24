@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Online</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="login-page" class="page">
+        <div class="login-container">
+            <h1>Iniciar Sesión</h1>
+            <form id="login-form">
+                <div class="form-group">
+                    <label>Correo:</label>
+                    <input type="email" id="login-correo" required>
+                </div>
+                <div class="form-group">
+                    <label>Contraseña:</label>
+                    <input type="password" id="login-contraseña" required>
+                </div>
+                <button type="submit">Ingresar</button>
+            </form>
+            <p style="margin-top: 20px; text-align: center;">
+                <strong>Credenciales de prueba:</strong><br>
+                Correo: bryan@email.com<br>
+                Contraseña: 123456789
+            </p>
+        </div>
+    </div>
+
+    <!-- Shop Page -->
+    <div id="shop-page" class="page" style="display: none;">
+        <div class="shop-header">
+            <h1>Tienda Online</h1>
+            <button id="logout-btn">Cerrar Sesión</button>
+            <p id="user-info"></p>
+        </div>
+
+        <div class="container">
+            <div class="col">
+                <h2>1. Elige un Producto</h2>
+                <div id="lista-productos"></div>
+            </div>
+
+            <div class="col">
+                <h2>2. Tu Carrito</h2>
+                <div id="carrito-items"></div>
+                <div id="total">Total a Pagar: $0.00</div>
+            </div>
+
+            <div class="col">
+                <h2>3. Datos de Entrega & Compra</h2>
+                <form id="form-compra">
+                    <div class="form-group">
+                        <label>Nombre:</label>
+                        <input type="text" id="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Correo:</label>
+                        <input type="email" id="correo" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Teléfono:</label>
+                        <input type="text" id="telefono" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Dirección:</label>
+                        <input type="text" id="direccion" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Ciudad:</label>
+                        <input type="text" id="ciudad" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Código Postal:</label>
+                        <input type="text" id="codigoPostal" required>
+                    </div>
+                    <button type="submit" class="btn-compra">Finalizar Compra</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
